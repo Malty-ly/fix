@@ -1,0 +1,44 @@
+# Binary
+/pcileechgen
+/bin/
+/dist/
+
+# Build output
+pcileech_datastore/
+*.bin
+*.bit
+*.json
+!internal/board/boards.json
+!testdata/donors/*.json
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+/analysis/
+PCILeechGen-EarlyAccess-*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vivado
+*.jou
+*.log
+*.str
+*.xpr
+.Xil/
