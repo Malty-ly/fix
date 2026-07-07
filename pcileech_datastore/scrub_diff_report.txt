@@ -1,0 +1,20 @@
+=== Config Space Overlay (19 changes) ===
+  [00C] 10 -> 00 - clear Cache Line Size
+  [004] 0406 -> 0006 - sanitize Command register (force BME+MSE)
+  [208] 00400000 -> 00462030 - set AER uncorrectable mask (spec defaults)
+  [214] 00006000 -> 00002000 - set AER correctable mask (spec defaults)
+  [20C] 00462010 -> 0045E011 - set AER uncorrectable severity (CT non-fatal per spec)
+  [010] A5200004 -> FFFFC004 - clamp BAR0 to 16 KB
+  [014] 00000000 -> FFFFFFFF - set upper dword of 64-bit BAR0 to 0xFFFFFFFF for size probe
+  [0D8] 00003000 -> 00002210 - relocate MSI-X PBA to 0x2210 (8 bytes, BIR=0)
+  [08C] 0143F844 -> 0143F812 - clamp Link Capabilities
+  [092] 1043 -> 1012 - clamp Link Status
+  [0B0] 0004 -> 0002 - clamp Link Control 2 target speed
+  [0AC] 0180001E -> 01800006 - clamp Link Capabilities 2 speed vector
+  [08C] 0143F812 -> 0143F012 - clear ASPM Support + Clock PM in Link Capabilities
+  [0A8] 0400 -> 0000 - disable LTR Mechanism Enable
+  [114] 00290A1F -> 00000000 - clear L1PM Substates Capabilities
+  [11C] 00000029 -> 00000000 - clear L1PM Substates Control 2
+  [084] 17E88FE2 -> 07E88FC0 - clamp Device Capabilities (MPS/phantom/exttag/FLR)
+  [088] 293F -> 281F - clamp Device Control (MPS/MRRS/phantom/exttag)
+  [0A4] 0011081F -> 0010001F - clamp Device Capabilities 2 (LTR/OBFF/tags/FRS)
